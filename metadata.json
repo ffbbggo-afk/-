@@ -1,0 +1,6 @@
+{
+  "name": "Chef Rescue",
+  "description": "منقذ الطبخ الذكي بالصوت لإنقاذ أخطاء الطهي فورياً وإعادة تدوير الأطباق التالفة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
